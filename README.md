@@ -2,7 +2,7 @@
 
 Track daily chicken processing pace and compare cumulative activity over equivalent operating weeks.
 
-**Poultry and eggs** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Poultry and eggs** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 1 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
